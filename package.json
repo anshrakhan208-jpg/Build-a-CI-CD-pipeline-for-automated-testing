@@ -1,0 +1,19 @@
+{
+  "name": "saucedemo-ci",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated browser tests for SauceDemo with a CI/CD pipeline that publishes the HTML report to GitHub Pages",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:one": "playwright test -g",
+    "report": "playwright show-report",
+    "build:site": "node scripts/build-site.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
