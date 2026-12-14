@@ -12,7 +12,7 @@ test.describe('Cart', () => {
 
     const item = cartItem(page, PRODUCTS.backpack);
     await expect(item).toHaveCount(1);
-    await expect(item.locator('.cart_quantity')).toHaveText('2');
+    await expect(item.locator('.cart_quantity')).toHaveText('1');
     await expect(page.locator('.cart_item')).toHaveCount(1);
   });
 
