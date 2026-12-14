@@ -22,7 +22,7 @@ tests/cart.spec.ts         TC03, TC04, TC12, TC13
 tests/checkout.spec.ts     TC05, TC06, TC14, TC15
 tests/inventory.spec.ts    TC09, TC10, TC11
 scripts/build-site.mjs     Builds the report website with the tested commit ID
-docs/evidence/             Screenshots for the pipeline proof
+docs/evidence/             Records for the pipeline proof
 ```
 
 ## Setup and run commands
@@ -165,19 +165,14 @@ Both jobs pass and the site now shows the new commit ID.
 
 | Run | Commit ID | Run link | Result |
 |---|---|---|---|
-| Pull request | `<sha>` | `<link>` | test passed, deploy skipped |
-| Baseline (main) | `<sha>` | `<link>` | test passed, deployed |
-| Failed (main) | `<sha>` | `<link>` | TC03 failed, deploy skipped |
-| Restored (main) | `<sha>` | `<link>` | test passed, deployed |
+| Pull request | `9cf439564c16c89c87ad9cf6da73bb5c03b32e5f` | https://github.com/anshrakhan208-jpg/Build-a-CI-CD-pipeline-for-automated-testing/actions/runs/49255901767 | 15 passed, deploy skipped |
+| Baseline (main) | `9cf439564c16c89c87ad9cf6da73bb5c03b32e5f` | https://github.com/anshrakhan208-jpg/Build-a-CI-CD-pipeline-for-automated-testing/actions/runs/49256534870 | 15 passed, deployed |
+| Failed (main) | `e0bc3147bde70c5692928157f9f84cb14667d4f4` | https://github.com/anshrakhan208-jpg/Build-a-CI-CD-pipeline-for-automated-testing/actions/runs/49256781437 | TC03 failed (expected "2", received "1"), 14 passed, deploy skipped |
+| Restored (main) | `c35447bc90efdd84284daedb8f08cba8e513316e` | https://github.com/anshrakhan208-jpg/Build-a-CI-CD-pipeline-for-automated-testing/actions/runs/49257345919 | 15 passed, deployed |
 
-Report website: `https://anshrakhan208-jpg.github.io/Build-a-CI-CD-pipeline-for-automated-testing/`
+Report website: https://anshrakhan208-jpg.github.io/Build-a-CI-CD-pipeline-for-automated-testing/
 
-Screenshots (in `docs/evidence/`):
-- `01-baseline-site.png`: report site showing the baseline commit ID
-- `02-failed-assertion.png`: failed TC03 assertion in the Actions log
-- `03-deploy-skipped.png`: workflow graph with the deploy job skipped
-- `04-site-still-baseline.png`: site still showing the baseline commit after the failure
-- `05-restored-site.png`: passing run and the site showing the restored commit ID
+The deployment history recorded after the failed run, before the restore, is in [`docs/evidence/deployments-after-failed-run.txt`](docs/evidence/deployments-after-failed-run.txt). The latest deployment at that point was the baseline commit.
 
 ### Why the previous report stayed online
 
