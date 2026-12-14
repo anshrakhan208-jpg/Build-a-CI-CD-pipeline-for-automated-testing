@@ -5,11 +5,11 @@ Automated browser tests for the [SauceDemo](https://www.saucedemo.com/) demo sho
 | Item | Value |
 |---|---|
 | Application under test | https://www.saucedemo.com/ |
-| Automation framework | Playwright Test (`@playwright/test` 1.49.1, TypeScript) |
+| Automation framework | Playwright Test (`@playwright/test` 1.66.0, TypeScript) |
 | Browser | Chromium (headless) |
 | CI service | GitHub Actions (`.github/workflows/ci.yml`) |
-| Report website | GitHub Pages: `https://<your-username>.github.io/<repo-name>/` |
-| Repository | `https://github.com/<your-username>/<repo-name>` |
+| Report website | GitHub Pages: `https://anshrakhan208-jpg.github.io/Build-a-CI-CD-pipeline-for-automated-testing/` |
+| Repository | `https://github.com/anshrakhan208-jpg/Build-a-CI-CD-pipeline-for-automated-testing` |
 
 ## Project structure
 
@@ -27,7 +27,7 @@ docs/evidence/             Screenshots for the pipeline proof
 
 ## Setup and run commands
 
-Requirements: Node.js 18 or newer, and Git.
+Requirements: Node.js 20 or newer, and Git.
 
 ```bash
 # 1. Install dependencies (creates package-lock.json with exact versions)
@@ -170,7 +170,7 @@ Both jobs pass and the site now shows the new commit ID.
 | Failed (main) | `<sha>` | `<link>` | TC03 failed, deploy skipped |
 | Restored (main) | `<sha>` | `<link>` | test passed, deployed |
 
-Report website: `https://<your-username>.github.io/<repo-name>/`
+Report website: `https://anshrakhan208-jpg.github.io/Build-a-CI-CD-pipeline-for-automated-testing/`
 
 Screenshots (in `docs/evidence/`):
 - `01-baseline-site.png`: report site showing the baseline commit ID
